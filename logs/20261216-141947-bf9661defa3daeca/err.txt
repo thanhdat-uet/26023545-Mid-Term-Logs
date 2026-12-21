@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-75lqfcrj\main.py", line 1, in <module>
+    sss
+NameError: name 'sss' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b_z9btqc\main.py", line 1, in <module>
+    sss
+NameError: name 'sss' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_l0r987s\main.py", line 1, in <module>
+    sss
+NameError: name 'sss' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2c_y3mox\main.py", line 1, in <module>
+    sss
+NameError: name 'sss' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oq5f141n\main.py", line 1, in <module>
+    sss
+NameError: name 'sss' is not defined

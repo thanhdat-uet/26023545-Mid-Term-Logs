@@ -1,0 +1,5 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9gm00d1b\main.py", line 5, in <module>
+    Continue
+NameError: name 'Continue' is not defined

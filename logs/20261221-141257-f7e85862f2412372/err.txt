@@ -1,0 +1,120 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sxtwqszz\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j_0be_b1\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i4w6d2pn\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-18e60l4g\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-thjuidq9\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4y5ios0b\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9_yxzvie\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qt0ewt1k\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f9ai9omo\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q6hq7576\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cu7bdix0\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-doufahz7\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ih5123y\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6soyocnl\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e_g1veg4\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-orp28h06\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xv3cs50k\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yyq06vel\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_2d4ts28\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6u2iraz4\main.py", line 3, in <module>
+    if 2 * x + k * i == n:
+           ^
+NameError: name 'x' is not defined

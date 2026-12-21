@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w2pcfwus\main.py", line 10
+    if b % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-68fijdcr\main.py", line 10
+    if b % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s19ou875\main.py", line 10
+    if b % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g019jtnt\main.py", line 10
+    if b % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ea4uyjkn\main.py", line 10
+    if b % i == 0
+                 ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f39tihg_\main.py", line 10
+    if b % i == 0
+                 ^
+SyntaxError: expected ':'

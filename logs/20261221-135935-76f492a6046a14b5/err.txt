@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4fchsjec\main.py", line 14
+    if tong=b and tongb=a:
+       ^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-065neh72\main.py", line 14
+    if tong=b and tongb=a:
+       ^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0564o5p8\main.py", line 14
+    if tong=b and tongb=a:
+       ^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cgns1uwf\main.py", line 14
+    if tong=b and tongb=a:
+       ^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mmcfzg4u\main.py", line 14
+    if tong=b and tongb=a:
+       ^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7n6349g\main.py", line 14
+    if tong=b and tongb=a:
+       ^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

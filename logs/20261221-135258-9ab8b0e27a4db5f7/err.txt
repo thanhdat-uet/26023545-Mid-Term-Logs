@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8ju6s5pg\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6elg5u0j\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3s1pa6a7\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mqmdsm_e\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wn1wilql\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mvpbhlg8\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8cyi_l9n\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5rshae5v\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vhvnytko\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sox6amx7\main.py", line 5
+    print("A "nam tren duong tron")
+                                 ^
+SyntaxError: unterminated string literal (detected at line 5)

@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nqejw_hv\main.py", line 4
+    continue
+    ^^^^^^^^
+SyntaxError: 'continue' not properly in loop
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3ynwrk3r\main.py", line 4
+    continue
+    ^^^^^^^^
+SyntaxError: 'continue' not properly in loop
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-snzpbzn_\main.py", line 4
+    continue
+    ^^^^^^^^
+SyntaxError: 'continue' not properly in loop
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uw8igbkz\main.py", line 4
+    continue
+    ^^^^^^^^
+SyntaxError: 'continue' not properly in loop
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f2wxzjq9\main.py", line 4
+    continue
+    ^^^^^^^^
+SyntaxError: 'continue' not properly in loop
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v2vxpjrw\main.py", line 4
+    continue
+    ^^^^^^^^
+SyntaxError: 'continue' not properly in loop

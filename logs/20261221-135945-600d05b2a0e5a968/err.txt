@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hg_hze3t\main.py", line 4, in <module>
+    if a % i ==o:
+               ^
+NameError: name 'o' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v1a1ubdg\main.py", line 4, in <module>
+    if a % i ==o:
+               ^
+NameError: name 'o' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kvz4c_x0\main.py", line 4, in <module>
+    if a % i ==o:
+               ^
+NameError: name 'o' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3d20uild\main.py", line 4, in <module>
+    if a % i ==o:
+               ^
+NameError: name 'o' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_dt9iko1\main.py", line 4, in <module>
+    if a % i ==o:
+               ^
+NameError: name 'o' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hkavs4_d\main.py", line 4, in <module>
+    if a % i ==o:
+               ^
+NameError: name 'o' is not defined

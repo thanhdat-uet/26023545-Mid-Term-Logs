@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9miqhjqo\main.py", line 2, in <module>
+    k = 9/5*C + 32
+            ^
+NameError: name 'C' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7naoitv3\main.py", line 2, in <module>
+    k = 9/5*C + 32
+            ^
+NameError: name 'C' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9efvjpxt\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '36.5'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aylrjtzx\main.py", line 2, in <module>
+    k = 9/5*C + 32
+            ^
+NameError: name 'C' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xwdlf0df\main.py", line 2, in <module>
+    k = 9/5*C + 32
+            ^
+NameError: name 'C' is not defined

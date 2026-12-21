@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-44ju6jqz\main.py", line 16
+    print(kq.replace('',:''))
+                        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-grqfzf8l\main.py", line 16
+    print(kq.replace('',:''))
+                        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2zocp1pu\main.py", line 16
+    print(kq.replace('',:''))
+                        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sdl3i3xv\main.py", line 16
+    print(kq.replace('',:''))
+                        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3wyujrl7\main.py", line 16
+    print(kq.replace('',:''))
+                        ^
+SyntaxError: invalid syntax

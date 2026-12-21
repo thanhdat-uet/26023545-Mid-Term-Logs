@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s6_sglsg\main.py", line 1, in <module>
+    ư
+NameError: name 'ư' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9nhx6pjd\main.py", line 1, in <module>
+    ư
+NameError: name 'ư' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gj41z8ql\main.py", line 1, in <module>
+    ư
+NameError: name 'ư' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lk_77614\main.py", line 1, in <module>
+    ư
+NameError: name 'ư' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tfopgz6f\main.py", line 1, in <module>
+    ư
+NameError: name 'ư' is not defined

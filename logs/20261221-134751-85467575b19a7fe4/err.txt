@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3pqr1n4j\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zzko2bln\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8yzybaiu\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dqtpogr9\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-amam4px8\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kcxunf4j\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0vaz0d_i\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yl2z_9bo\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k4whqhe1\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-glb3btpn\main.py", line 3
+    a, b = int(input().,split())
+                       ^
+SyntaxError: invalid syntax

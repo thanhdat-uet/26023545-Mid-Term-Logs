@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lbr1slod\main.py", line 2
+    return bin(a ^ b )count('1')
+                      ^^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gviilzrp\main.py", line 2
+    return bin(a ^ b )count('1')
+                      ^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hmwjwykn\main.py", line 2
+    return bin(a ^ b )count('1')
+                      ^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3lwei1wn\main.py", line 2
+    return bin(a ^ b )count('1')
+                      ^^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qpkfwg3r\main.py", line 2
+    return bin(a ^ b )count('1')
+                      ^^^^^
+SyntaxError: invalid syntax

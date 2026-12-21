@@ -1,0 +1,8 @@
+=== #1 ===
+A(0.000.00)nam ngoai duong tron
+=== #2 ===
+A(0.000.00)nam ngoai duong tron
+=== #3 ===
+A(1.001.00)nam ngoai duong tron
+=== #9 ===
+A(15.0011.00)nam ngoai duong tron

@@ -1,0 +1,80 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2zdlxxft\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    math 95 science 88 english 92 history 75
+         ^^
+SyntaxError: invalid syntax
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-29cnhj7l\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    apple 10 banana 20 orange 15
+          ^^
+SyntaxError: invalid syntax
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7qk0fg5m\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    a 10 b 20 c 30
+      ^^
+SyntaxError: invalid syntax
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1zvofjbn\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    red 50 green 50 blue 60
+        ^^
+SyntaxError: invalid syntax
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wcwg_hwy\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    x -5 y -10 z -2
+         ^
+SyntaxError: invalid syntax
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wy3agfr9\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    math 95 science 88 english 92 history 75
+         ^^
+SyntaxError: invalid syntax
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3viuos8r\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    apple 10 banana 20 orange 15
+          ^^
+SyntaxError: invalid syntax
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5ll3m5c6\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    a 10 b 20 c 30
+      ^^
+SyntaxError: invalid syntax
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lwm6zr_d\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    red 50 green 50 blue 60
+        ^^
+SyntaxError: invalid syntax
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l_gpm75b\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    x -5 y -10 z -2
+         ^
+SyntaxError: invalid syntax

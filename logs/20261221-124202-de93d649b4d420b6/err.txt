@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9k9oc6cd\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7elxrvi7\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pb0iab7u\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-exg4qkq1\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8vqd5266\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bjm3x711\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jzzm0zph\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9roe3vgf\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gua2mzs5\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nmnbeu_k\main.py", line 1
+    def Max_Of_Two(a, b)
+                        ^
+SyntaxError: expected ':'

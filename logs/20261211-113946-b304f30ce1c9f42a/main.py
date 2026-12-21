@@ -1,0 +1,1 @@
+thanhdat= list(input().split())

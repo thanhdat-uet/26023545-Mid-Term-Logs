@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iu0u0xal\main.py", line 6, in <module>
+    ketqua(d[i-1]) == d[i]
+    ~~~~~~^^^^^^^^
+TypeError: 'dict' object is not callable

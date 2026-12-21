@@ -1,0 +1,32 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ndhvg2ys\main.py", line 2, in <module>
+    r=int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v06da_sw\main.py", line 2, in <module>
+    r=int(input())
+ValueError: invalid literal for int() with base 10: '3.5'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dq1ekfuq\main.py", line 2, in <module>
+    r=int(input())
+ValueError: invalid literal for int() with base 10: '3.25'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m3vd192n\main.py", line 3, in <module>
+    a, b = map(int, input().split())
+    ^^^^
+ValueError: invalid literal for int() with base 10: '0.6'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lie05n86\main.py", line 3, in <module>
+    a, b = map(int, input().split())
+    ^^^^
+ValueError: invalid literal for int() with base 10: '-3.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ljak4nig\main.py", line 2, in <module>
+    r=int(input())
+ValueError: invalid literal for int() with base 10: '1.5'

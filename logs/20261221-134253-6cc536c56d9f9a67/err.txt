@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pztu3r_2\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pztu3r_2\main.py", line 2, in hamming_distance
+    return bin(a ^ b).count('1')
+               ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d003zu25\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d003zu25\main.py", line 2, in hamming_distance
+    return bin(a ^ b).count('1')
+               ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7x32v3z\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7x32v3z\main.py", line 2, in hamming_distance
+    return bin(a ^ b).count('1')
+               ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vptxg9fm\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vptxg9fm\main.py", line 2, in hamming_distance
+    return bin(a ^ b).count('1')
+               ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xfskrf_w\main.py", line 6, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xfskrf_w\main.py", line 2, in hamming_distance
+    return bin(a ^ b).count('1')
+               ^
+NameError: name 'a' is not defined

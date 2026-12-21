@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1q0wc2d9\main.py", line 5
+    if (x in tra_sua) and (x not on giao):
+                                 ^^
+SyntaxError: invalid syntax. Did you mean 'in'?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jflfy2ta\main.py", line 5
+    if (x in tra_sua) and (x not on giao):
+                                 ^^
+SyntaxError: invalid syntax. Did you mean 'in'?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zw5a4vpg\main.py", line 5
+    if (x in tra_sua) and (x not on giao):
+                                 ^^
+SyntaxError: invalid syntax. Did you mean 'in'?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vmw8bfyy\main.py", line 5
+    if (x in tra_sua) and (x not on giao):
+                                 ^^
+SyntaxError: invalid syntax. Did you mean 'in'?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bm7xm_2j\main.py", line 5
+    if (x in tra_sua) and (x not on giao):
+                                 ^^
+SyntaxError: invalid syntax. Did you mean 'in'?

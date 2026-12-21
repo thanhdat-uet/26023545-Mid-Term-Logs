@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-81i0fhzd\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b2l0eugl\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-njhi00db\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-da9wlakv\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nz9izlk5\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sze2bgj0\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hjp87goa\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lac34kby\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vkxp2hc1\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nnx_327u\main.py", line 1, in <module>
+    d
+NameError: name 'd' is not defined. Did you mean: 'id'?

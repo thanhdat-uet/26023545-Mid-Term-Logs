@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hmzymqcq\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b1nm8k_p\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-17br5dh5\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xsps4izr\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-el6g1xs9\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8cq8e5a5\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w93oytfa\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-klrzg9i2\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nrzntf5n\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3_c5pj3q\main.py", line 3
+    a, b = map(int, input().,split())
+                            ^
+SyntaxError: invalid syntax

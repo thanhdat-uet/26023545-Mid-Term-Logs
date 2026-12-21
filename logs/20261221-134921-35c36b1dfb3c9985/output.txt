@@ -1,0 +1,8 @@
+=== #1 ===
+A(x1, y1) nam ngoai duong tron
+=== #2 ===
+A(x1, y1) nam ngoai duong tron
+=== #3 ===
+A(x1, y1) nam ngoai duong tron
+=== #9 ===
+A(x1, y1) nam ngoai duong tron

@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gj74_8ya\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m3t0930d\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h7o25mip\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d8jyyc_d\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kmhqwqj4\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e8784o5r\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tizuddh6\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1ery37an\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i53hewtv\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t6ly7j3o\main.py", line 3, in <module>
+    a, b = float(int, input().split())
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float expected at most 1 argument, got 2

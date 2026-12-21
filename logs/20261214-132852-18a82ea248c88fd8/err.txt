@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j9celfv2\main.py", line 5, in <module>
+    if int(d[i])>k:
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: 'science'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y1dcf1fa\main.py", line 5, in <module>
+    if int(d[i])>k:
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: 'banana'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-03ql49to\main.py", line 5, in <module>
+    if int(d[i])>k:
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: 'b'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tpdyn14r\main.py", line 5, in <module>
+    if int(d[i])>k:
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: 'green'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4fi1gk5i\main.py", line 5, in <module>
+    if int(d[i])>k:
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: 'y'
